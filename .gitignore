@@ -1,0 +1,77 @@
+# ==========================================
+# Java / Maven - build e arquivos temporarios
+# ==========================================
+target/
+*.class
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Quarkus - arquivos locais gerados
+.quarkus/
+.quarkus-analytics/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse / NetBeans / VS Code
+.project
+.classpath
+.settings/
+.factorypath
+.apt_generated/
+.apt_generated_tests/
+nb-configuration.xml
+nbproject/private/
+nbbuild/
+nbdist/
+.vscode/
+
+# Variaveis de ambiente e configuracoes locais
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+application-local.properties
+application-local.yml
+application-local.yaml
+application-secrets.properties
+application-secrets.yml
+application-secrets.yaml
+
+# Certificados privados e keystores locais
+.certs/
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Logs, dumps e arquivos de diagnostico
+*.log
+logs/
+*.hprof
+hs_err_pid*
+replay_pid*
+*.pid
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+*.orig
+*.rej
